@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mueen.com.sa/sitemap.xml
+Sitemap: https://main.mueen.com.sa/sitemap.xml
